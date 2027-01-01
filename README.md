@@ -1,8 +1,8 @@
-Install project
-Configure route
-Set up Controller
-Configure Model
-Code Each Method and Create its views
+Install project: Done
+Configure route: Done
+Set up Controller: Done
+Configure Model:Done
+Code Each Method and Create its views: In progress
 
 
 
